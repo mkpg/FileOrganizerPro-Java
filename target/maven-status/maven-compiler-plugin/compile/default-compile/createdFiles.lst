@@ -1,0 +1,13 @@
+com\fileorganizer\FileOrganizerGUI.class
+com\fileorganizer\Main.class
+com\fileorganizer\FileOrganizer.class
+com\fileorganizer\Scheduler$Frequency.class
+com\fileorganizer\Scheduler$SchedulerCallback.class
+com\fileorganizer\FileOrganizerConsole.class
+com\fileorganizer\FileOrganizerGUI$1.class
+com\fileorganizer\FileOrganizer$1.class
+com\fileorganizer\FileOrganizer$OrganizeResult.class
+com\fileorganizer\Scheduler$1.class
+com\fileorganizer\Scheduler.class
+module-info.class
+com\fileorganizer\FileCategory.class
